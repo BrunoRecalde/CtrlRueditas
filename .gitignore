@@ -12,3 +12,6 @@ DerivedData/
 *.p12
 *.mobileprovision
 .env
+
+/dist/
+/build-source/
