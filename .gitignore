@@ -1,0 +1,14 @@
+.build/
+.swiftpm/
+.DS_Store
+xcuserdata/
+DerivedData/
+*.app
+*.dmg
+*.zip
+*.csv
+*.log
+*.mov
+*.p12
+*.mobileprovision
+.env
